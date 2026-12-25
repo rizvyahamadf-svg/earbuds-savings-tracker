@@ -1,0 +1,6 @@
+{
+  "name": "Earbuds Savings Tracker",
+  "description": "Track daily BDT savings toward Oraimo SpaceBuds Lite 2 and QCY MeloBuds N20 Pro with Friday-excluded streak and smart purchase date estimator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

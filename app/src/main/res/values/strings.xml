@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Earbuds Savings Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+
+    <!-- Earbud Names -->
+    <string name="earbud_oraimo_name">Oraimo SpaceBuds Lite 2</string>
+    <string name="earbud_qcy_name">QCY MeloBuds N20 Pro</string>
+    <string name="earbud_oraimo_short">Oraimo Lite 2</string>
+    <string name="earbud_qcy_short">QCY N20 Pro</string>
+    <string name="earbud_oraimo_image_desc">Oraimo SpaceBuds Lite 2 wireless earbuds</string>
+    <string name="earbud_qcy_image_desc">QCY MeloBuds N20 Pro wireless earbuds</string>
+
+    <!-- Dashboard -->
+    <string name="total_saved_label">TOTAL SAVED</string>
+    <string name="shared_pool_subtitle">Shared pool for both earbuds</string>
+    <string name="ready_to_buy">Ready to Buy!</string>
+    <string name="target_goals_title">Target Comparison</string>
+    <string name="edit_target_desc">Edit %1$s target price</string>
+    <string name="amount_left">%1$s left</string>
+    <string name="goal_reached_surplus">+%1$s above target</string>
+
+    <!-- Quick Deposit -->
+    <string name="quick_deposit_title">Quick Deposit</string>
+    <string name="quick_add_100">+৳100</string>
+    <string name="quick_add_150">+৳150</string>
+    <string name="quick_add_200">+৳200</string>
+    <string name="quick_add_custom">Custom</string>
+    <string name="undo_action">Undo</string>
+    <string name="deposit_added_msg">Added %1$s to savings</string>
+    <string name="withdraw_added_msg">Withdrew %1$s from savings</string>
+    <string name="entry_undone_msg">Transaction undone</string>
+
+    <!-- Weekly Strip & Friday -->
+    <string name="weekly_progress_title">This Week</string>
+    <string name="weekly_subtitle">Sat – Thu saving days • Fri OFF</string>
+    <string name="day_off">OFF</string>
+    <string name="friday_banner_title">Friday Off — No saving required today (bonus deposit optional)</string>
+    <string name="streak_days_plural">%1$d-day streak</string>
+    <string name="streak_days_zero">Start streak today</string>
+    <string name="streak_hint">Skipping Friday keeps your streak</string>
+
+    <!-- Smart ETA -->
+    <string name="smart_eta_title">Smart Purchase ETA</string>
+    <string name="smart_eta_subtitle">Daily saving pace (skips every Friday)</string>
+    <string name="rate_100">৳100/day</string>
+    <string name="rate_150">৳150/day</string>
+    <string name="rate_200">৳200/day</string>
+    <string name="eta_saving_days">%1$d saving days</string>
+    <string name="eta_calendar_days">%1$d calendar days</string>
+    <string name="eta_ready_today">Available today</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_custom_title">Log Transaction</string>
+    <string name="dialog_deposit_tab">Deposit</string>
+    <string name="dialog_withdraw_tab">Withdraw</string>
+    <string name="dialog_amount_label">Amount (৳)</string>
+    <string name="dialog_note_label">Note (optional)</string>
+    <string name="dialog_note_placeholder">e.g., Pocket money, freelance bonus</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_edit_target_title">Edit Target Price</string>
+    <string name="dialog_target_label">Target Price (৳)</string>
+    <string name="dialog_reset_default">Reset Default</string>
+    <string name="dialog_delete_title">Delete Transaction?</string>
+    <string name="dialog_delete_body">Remove %1$s on %2$s from your savings history? Your total saved balance will update automatically.</string>
+    <string name="dialog_delete_confirm">Delete</string>
+    <string name="error_invalid_amount">Enter a valid amount greater than 0</string>
+    <string name="error_insufficient_balance">Cannot withdraw more than total saved (%1$s)</string>
+
+    <!-- History -->
+    <string name="history_title">Savings History</string>
+    <string name="history_empty_title">No transactions yet</string>
+    <string name="history_empty_subtitle">Tap +৳100, +৳150, +৳200, or Custom on the Dashboard to start building your earbuds fund.</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_deposits">Deposits</string>
+    <string name="history_filter_withdrawals">Withdrawals</string>
+    <string name="history_delete_desc">Delete transaction</string>
+    <string name="history_friday_bonus">Friday Bonus</string>
+    <string name="history_total_deposits">Deposited</string>
+    <string name="history_total_withdrawn">Withdrawn</string>
+    <string name="history_entries_count">%1$d entries</string>
+
+    <!-- Settings -->
+    <string name="settings_desc">Edit target prices</string>
+    <string name="settings_sheet_title">Target Prices &amp; Pace</string>
+    <string name="theme_toggle_desc">Appearance follows system Light/Dark theme</string>
+</resources>
